@@ -1,0 +1,32 @@
+.wrapper1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-auto-rows: 80px;
+
+}
+.wrapper1 div {
+    background-color: rgb(202, 68, 68);
+    border: 1px;
+    border-color: black;
+    border-style: groove;
+}
+.wrapper2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-auto-rows: 80px;
+
+}
+.wrapper2 div {
+    background-color: rgb(59, 179, 59);
+    border: 1px;
+    border-color: black;
+    border-style: groove;
+}
+#box1 {
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+#box2 {
+    grid-row: 2;
+    grid-row-end: 5;
+}

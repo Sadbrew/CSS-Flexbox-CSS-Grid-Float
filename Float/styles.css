@@ -1,0 +1,13 @@
+
+img {
+    float: right;
+    margin: 5px;
+    clear:both;
+}
+p {
+    padding: 10px;
+    overflow:auto;
+    display:block;
+    box-sizing: border-box;
+    border: solid;
+}
